@@ -86,11 +86,10 @@ mkdocs serve          # → http://127.0.0.1:8000
   `catalog-info.yaml`. Backstage refresca las locations periódicamente; desde la página del
   componente puedes forzarlo (icono de refresco).
 
-## Ajustes pendientes de tu instancia
+## Integración con la instancia
 
-- **Owner**: `catalog-info.yaml` declara `owner: guests`, el grupo de ejemplo que trae
-  Backstage recién instalado (`examples/org.yaml`). Cuando definas tus usuarios/grupos
-  reales (p. ej. con la integración de GitHub org), cámbialo — por ejemplo a
-  `user:default/luismigo91`.
-- **Registro sobre `main`**: las URLs de arriba apuntan a `main`; hasta que esta rama se
-  mergee, puedes registrar la URL equivalente de la rama de trabajo para probar.
+- **Owner**: `catalog-info.yaml` declara `owner: group:games`, definido en
+  `catalog/org.yaml` de `server-personal` (junto a `homelab`, el grupo de la infra).
+- **Registro**: el componente está dado de alta como location explícita en la config
+  de Backstage (`app-config*.yaml` de `server-personal`), así que se refresca solo;
+  no hace falta registrarlo a mano.
