@@ -28,6 +28,5 @@ metadata:
 spec:
   type: application
   lifecycle: experimental
-  # "guests" es el grupo de ejemplo que trae Backstage recién instalado
-  # (examples/org.yaml). Cámbialo por tu usuario/grupo real cuando lo tengas.
-  owner: guests
+  # Grupo del catálogo de Backstage (catalog/org.yaml en server-personal).
+  owner: group:games
