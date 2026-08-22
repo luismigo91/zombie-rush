@@ -1,0 +1,18 @@
+# Configuración de TechDocs (Backstage genera la web de docs con MkDocs).
+# Previsualizar en local: pip install mkdocs-techdocs-core && mkdocs serve
+site_name: Zombie Rush
+site_description: Documentación técnica de Zombie Rush — crowd shooter 2D en Unity (Android / WebGL)
+repo_url: https://github.com/luismigo91/zombie-rush
+edit_uri: edit/main/docs/
+
+nav:
+  - Inicio: index.md
+  - Arquitectura: arquitectura.md
+  - Desarrollo: desarrollo.md
+  - Builds (APK y Web): builds.md
+  - Backstage y TechDocs: backstage.md
+  - Referencias:
+      - Brief de arte: ART_BRIEF.md
+
+plugins:
+  - techdocs-core
