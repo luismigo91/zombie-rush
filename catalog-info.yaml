@@ -1,0 +1,33 @@
+# Descriptor de catálogo para Backstage.
+# Para registrarlo: Backstage → Create... → Register Existing Component →
+#   https://github.com/luismigo91/zombie-rush/blob/main/catalog-info.yaml
+# Más detalles en docs/backstage.md (o en la pestaña Docs del componente).
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: zombie-rush
+  title: Zombie Rush
+  description: >-
+    Juego móvil arcade 2D en Unity (URP 2D + Linear): crowd shooter con gates
+    al estilo Last Z. Escuadrón que dispara recto y crece con gates/jaulas por
+    100 niveles deterministas. Target Android vertical, con build WebGL local.
+  annotations:
+    github.com/project-slug: luismigo91/zombie-rush
+    # La documentación TechDocs (mkdocs.yml + docs/) vive en la raíz del repo.
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - unity
+    - csharp
+    - android
+    - webgl
+    - game
+  links:
+    - url: https://github.com/luismigo91/zombie-rush
+      title: Repositorio en GitHub
+      icon: github
+spec:
+  type: application
+  lifecycle: experimental
+  # "guests" es el grupo de ejemplo que trae Backstage recién instalado
+  # (examples/org.yaml). Cámbialo por tu usuario/grupo real cuando lo tengas.
+  owner: guests
