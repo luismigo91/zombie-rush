@@ -15,6 +15,10 @@ metadata:
     github.com/project-slug: luismigo91/zombie-rush
     # La documentación TechDocs (mkdocs.yml + docs/) vive en la raíz del repo.
     backstage.io/techdocs-ref: dir:.
+    # Tarjeta de calidad de código (plugin de SonarQube en Backstage).
+    # Con SonarQube Cloud la key suele ser "luismigo91_zombie-rush"; ajústala
+    # si no coincide. Detalles en docs/sonarqube.md.
+    sonarqube.org/project-key: zombie-rush
   tags:
     - unity
     - csharp

@@ -43,6 +43,7 @@ zombie-rush/
 │   └── WebGLTemplates/     plantilla web ZombieRush (9:16 letterbox)
 ├── docs/                   esta documentación (TechDocs) + briefs de arte/web
 ├── openspec/               specs y cambios (flujo OpenSpec)
+├── ops/                    infraestructura local (SonarQube con Docker)
 ├── play/                   ficha, políticas y assets de Google Play
 ├── catalog-info.yaml       descriptor del catálogo de Backstage
 └── mkdocs.yml              configuración de TechDocs (MkDocs)
@@ -68,3 +69,4 @@ el cambio activo de OpenSpec es **`art-pass`**.
 - [Builds (APK y Web)](builds.md) — compilar e instalar en Android, y compilar/publicar la web.
 - [Backstage y TechDocs](backstage.md) — cómo se registra este repo en Backstage y cómo
   mantener esta documentación.
+- [SonarQube](sonarqube.md) — análisis estático del C# y su tarjeta en Backstage.
